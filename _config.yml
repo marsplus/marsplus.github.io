@@ -7,6 +7,8 @@ locale: en_GB
 encoding: utf-8
 markdown: kramdown
 mathjax: true
+# Tracking runs only in production; local previews are excluded.
+goatcounter_code: "sixie-yu"
 menu:
   - page: Blog
     url: /
