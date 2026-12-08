@@ -6,7 +6,7 @@ essays:
     topic: Graph algorithms
     description: How a topological order turns PageRank into a single pass, with careful handling of dangling nodes.
     url: /blog/pagerank-for-dags/
-  - title: "Tuning Security triage prompt with GEPA: when more isn’t better"
+  - title: "Tuning security triage prompts with GEPA: when more isn’t better"
     date: "2026-11-05"
     topic: Prompt optimization
     description: What happened when we increased the tuning budget and used a stronger reflection model to improve a security triage prompt.
