@@ -11,7 +11,6 @@ layout: site
   {% assign essay_url = essay.url %}
   {% unless essay_url contains '://' %}{% assign essay_url = essay_url | relative_url %}{% endunless %}
   <article class="essay">
-    <p class="topic">{{ essay.topic | escape }}</p>
     <div>
       <h2><a href="{{ essay_url | escape }}">{{ essay.title | escape }}</a></h2>
       <p class="summary">{{ essay.description | escape }}</p>
